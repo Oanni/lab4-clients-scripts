@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Список для чтения</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Список для чтения</h1>
+
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">Все</button>
+      <button class="filter-btn" data-filter="to-read">К прочтению</button>
+      <button class="filter-btn" data-filter="read">Прочитано</button>
+    </div>
+
+    <div id="noFilterMessage" class="no-results">В текущем режиме нет записей</div>
+
+    <form id="addForm" class="add-form">
+      <input type="text" id="titleInput" placeholder="Название записи" required>
+      <button type="submit" class="btn add-btn">Добавить</button>
+    </form>
+
+    <ul id="list" class="list"></ul>
+
+    <div id="message" class="message"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
